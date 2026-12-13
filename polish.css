@@ -374,7 +374,7 @@ button:disabled{cursor:default;opacity:.55}
 .home-page .sponsor-logo{height:126px}
 
 /* Timetable sessions use the same name-badge language without tilting text. */
-.home-page .agenda-table .agenda-cell{--session-paper:#edf3ff;--session-edge:#90acd5;background:var(--session-paper);border:1px solid var(--session-edge);border-left-width:3px;border-radius:7px;padding:12px 10px;width:calc(100% - 16px);height:calc(100% - 20px);margin:10px 8px;gap:12px;box-shadow:1px 2px 0 #20212420;transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page .agenda-table .agenda-cell{--session-paper:#edf3ff;--session-edge:#90acd5;background:var(--session-paper);border:1px solid var(--session-edge);border-left-width:3px;border-radius:7px;padding:12px 10px;width:calc(100% - 16px);margin:10px 8px;gap:12px;box-shadow:1px 2px 0 #20212420;transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
 .home-page .agenda-table .agenda-cell.workshop{--session-paper:#edf7e9;--session-edge:#8eb581}
 .home-page .agenda-table .agenda-cell.cloud{--session-paper:#fff5d8;--session-edge:#cfb365}
 .home-page .agenda-table .agenda-cell-title{font-size:14px;line-height:1.65;font-weight:600;letter-spacing:-.01em}
